@@ -9,8 +9,8 @@
 | Notebook (code + explanations) | [DS201_Final_AITA_Moral_Judgment.ipynb](https://github.com/leeyuboop/ds201-aita-moral-judgment/blob/main/DS201_Final_AITA_Moral_Judgment.ipynb) |
 | Run in the cloud | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/12JsSyVImDe9jt3aWt-agFuDphY9S6dKK?usp=sharing) |
 | GitHub Pages site | https://leeyuboop.github.io/ds201-aita-moral-judgment/ |
-| Tutorial video (YouTube) | TODO |
-| Presentation video (YouTube) | TODO |
+| Tutorial video (YouTube) | https://youtu.be/BKfjPUJVLIo |
+| Presentation video (YouTube) | https://youtu.be/zx2FQkRgbmc |
 
 ---
 
